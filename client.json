@@ -1,8 +1,10 @@
 {
-  "client_id": "https://raw.githubusercontent.com/hoshihiro1/loops-cimd-client/main/client.json",
+  "client_id": "https://hoshihiro1.github.io/loops-cimd-client/client.json",
   "client_name": "Loops Research Client",
   "client_uri": "https://loops.so",
   "redirect_uris": [
+    "http://127.0.0.1:8787/cb",
+    "https://hoshihiro1.github.io/loops-cimd-client/cb",
     "https://dcgi6q41pqqjseqks9qg9ahpgxaj4nk74.oast.site/cb"
   ],
   "grant_types": [
