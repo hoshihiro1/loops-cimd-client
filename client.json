@@ -1,0 +1,17 @@
+{
+  "client_id": "https://raw.githubusercontent.com/hoshihiro1/loops-cimd-client/main/client.json",
+  "client_name": "Loops Research Client",
+  "client_uri": "https://loops.so",
+  "redirect_uris": [
+    "https://dcgi6q41pqqjseqks9qg9ahpgxaj4nk74.oast.site/cb"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp"
+}
